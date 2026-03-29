@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <Frameset >
-        <Frame></Frame>
-    </Frameset>
+    <title>Frame Set Example</title>
 </head>
-<body>
-    
-</body>
+<frameset cols="33%,33%,34%">
+    <frame src="image.html" name="imgFrame" noresize>
+    <frame src="content.html" name="paraFrame" noresize>
+    <frame src="link.html" name="linkFrame" noresize>
+    <noframes>
+        Your browser does not support frames.
+    </noframes>
+</frameset>
 </html>
